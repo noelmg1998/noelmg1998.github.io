@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bible Untold — Metas del canal</title>
+<title>The Golden Library — Metas del canal</title>
 <meta name="theme-color" content="#060504">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -91,9 +91,9 @@
       <path d="M12 5.5C10 3.8 7.2 3 3.8 3c-.5 0-.8.35-.8.85V19c0 .5.35.85.85.83 3.3-.15 6.15.65 8.15 2.32 2-1.67 4.85-2.47 8.15-2.32.5.02.85-.33.85-.83V3.85c0-.5-.3-.85-.8-.85C16.8 3 14 3.8 12 5.5Z"/>
       <path d="M12 5.5v16.5"/>
     </svg>
-    <div class="canal">BIBLE UNTOLD</div>
+    <div class="canal">THE GOLDEN LIBRARY</div>
     <h1>Metas del canal</h1>
-    <div class="sub">YouTube · @BibleUntoldWorld</div>
+    <div class="sub">YouTube · @TheGoldenLibraryTV</div>
   </div>
 
   <div class="card goal">
@@ -101,7 +101,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="#f5c451" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="8" r="3.4"/><path d="M3.2 19.4c.7-3 3-4.6 5.8-4.6s5.1 1.6 5.8 4.6"/><path d="M15.5 5.4a3.4 3.4 0 0 1 0 5.9M17.8 15.2c1.6.7 2.7 2 3.1 4.2"/></svg>
       <div class="label">SUSCRIPTORES</div>
     </div>
-    <div class="num"><span id="subs">—</span> <span class="de">de 100,000</span></div>
+    <div class="num"><span id="subs">—</span> <span class="de">de 1,000</span></div>
     <div class="miles" id="milesSubs"><div class="track"></div><div class="fill" id="fillSubs"></div></div>
     <div class="pie"><span class="pct" id="pctSubs"></span><span class="falta" id="faltaSubs"></span></div>
   </div>
@@ -167,13 +167,13 @@
       pintarMiles($("milesHoras"), $("fillHoras"), d.horas, d.metaHoras);
     });
   }
-  buildMiles($("milesSubs"), 100000, [10000, 50000, 100000]);
+  buildMiles($("milesSubs"), 1000, [100, 500, 1000]);
   buildMiles($("milesHoras"), 4000, [1000, 2000, 4000]);
   fetch("data.json?t=" + Date.now(), { cache:"no-store" })
     .then(function(r){ return r.json(); })
     .then(pintar)
     .catch(function(){
-      pintar({ suscriptores:1787, metaSuscriptores:100000, horas:5, metaHoras:4000, actualizado:"2026-12-01" });
+      pintar({ suscriptores:57, metaSuscriptores:1000, horas:16, metaHoras:4000, actualizado:"2026-12-03" });
     });
 })();
 </script>
