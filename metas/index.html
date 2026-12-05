@@ -257,7 +257,7 @@
     $("horas").textContent = fmt(d.horas || 0);
     $("pctHoras").textContent = pctH.toFixed(2) + "% del camino";
     $("faltaHoras").textContent = "Faltan " + fmt((d.metaHoras || 4000) - (d.horas || 0));
-    $("nota").textContent = "Actualizado: " + fechaLinda(d.actualizado) + " · YouTube se actualiza cada mañana desde YouTube Studio; TikTok se actualiza cuando Noel reporta el número.";
+    $("nota").textContent = "Actualizado: " + fechaLinda(d.actualizado) + " · Ambos números se actualizan cada mañana: YouTube desde Studio y TikTok desde el perfil público.";
     requestAnimationFrame(function(){
       $("barYT").style.width = Math.min(100, pctYT) + "%";
       $("barTT").style.width = Math.min(100, pctTT) + "%";
